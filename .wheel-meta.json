@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1075,
+  "structure": "umbrella",
+  "slug": "westernsydneykitchenrenovation-111",
+  "project": "kitchen-renovations-western-sydney-signs-you-need-1f7bf3133cc25",
+  "parent_t1_ref": "westernsydneykitchenrenovation-155",
+  "node_role": "feeder",
+  "money_target": "westernsydneykitchenrenovation.com.au",
+  "primary_kw": "kitchen renovations western sydney signs you need",
+  "intended_url": "https://sitesau.github.io/westernsydneykitchenrenovation-111/",
+  "tier": "T2",
+  "writeback_nonce": "2b04003262ca023c",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/kitchen-renovations-western-sydney-how-to-choose-014fcb0f0268aa/",
+      "anchor": "more on kitchen renovations western sydney how to choose",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
